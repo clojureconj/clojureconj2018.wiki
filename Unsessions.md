@@ -3,6 +3,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * When: Thursday, Nov 29, 7:00-10:00 pm (1-hour slots)
 * Where: Durham Convention Center
 * Equipment: Projectors and screens will be available
+* Add proposal or interest by: Sunday, Nov 18th
 
 ## Proposal template
 
