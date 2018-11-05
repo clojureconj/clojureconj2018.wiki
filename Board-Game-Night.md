@@ -16,3 +16,10 @@ This wiki page is for suggestions for Clojure/conj 2018 Board Game Night.
 * **Player Count:** 4
 * **Description:** [Collaborative superhero card game](https://sentinelsofthemultiverse.com/) 
 * **Interest:** 
+
+### Handful of Stars
+
+* **Hosted by:** Jaret Binford
+* **Player Count:** 4
+* **Description:** [Four player space strategy/conquest game](https://boardgamegeek.com/boardgame/197320/handful-stars) 
+* **Interest:** 
