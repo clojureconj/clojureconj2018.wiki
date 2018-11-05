@@ -38,3 +38,10 @@ This wiki page is for suggestions for Clojure/conj 2018 Board Game Night.
 * **Player Count:** 2-6
 * **Description:** [Lightweight card/dice battler](https://boardgamegeek.com/boardgame/70323/king-tokyo) 
 * **Interest:** 
+
+### Terraforming Mars
+
+* **Hosted by:** Marshall Thompson
+* **Player Count:** 1-5
+* **Description:** [Resource management, tile-laying, economy building](https://boardgamegeek.com/boardgame/167791/terraforming-mars) 
+* **Interest:** 
