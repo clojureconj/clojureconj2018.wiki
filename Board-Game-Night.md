@@ -23,3 +23,11 @@ This wiki page is for suggestions for Clojure/conj 2018 Board Game Night.
 * **Player Count:** 4
 * **Description:** [Four player space strategy/conquest game](https://boardgamegeek.com/boardgame/197320/handful-stars) 
 * **Interest:** 
+
+
+### Thornwatch
+
+* **Hosted by:** Justin Gehtland
+* **Player Count:** 3-6
+* **Description:** [3-6 player collaborative RPG/cards/board/etc.](https://boardgamegeek.com/boardgame/159011/thornwatch) 
+* **Interest:** 
