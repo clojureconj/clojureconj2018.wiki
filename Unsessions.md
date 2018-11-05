@@ -1,0 +1,16 @@
+This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions give you the opportunity to propose your own topics and find others with similar interests. We'll have several rooms available at the conference hotel on the night of Thursday, Nov 29.
+
+* When: Thursday, Nov 29, 7:00-10:00 pm (1-hour slots)
+* Where: Durham Convention Center
+* Equipment: Projectors and screens will be available
+
+## Proposal template
+
+### Elements of Abstraction
+
+* **Hosted by:** host
+* **Description:** short description
+* **Interest:** attendees list your interest here 
+
+## Proposals
+
