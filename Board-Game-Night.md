@@ -31,3 +31,10 @@ This wiki page is for suggestions for Clojure/conj 2018 Board Game Night.
 * **Player Count:** 3-6
 * **Description:** [3-6 player collaborative RPG/cards/board/etc.](https://boardgamegeek.com/boardgame/159011/thornwatch) 
 * **Interest:** 
+
+### King of Tokyo
+
+* **Hosted by:** Luke VanderHart
+* **Player Count:** 2-6
+* **Description:** [Lightweight card/dice battler](https://boardgamegeek.com/boardgame/70323/king-tokyo) 
+* **Interest:** 
