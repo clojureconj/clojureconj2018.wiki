@@ -45,3 +45,9 @@ This wiki page is for suggestions for Clojure/conj 2018 Board Game Night.
 * **Player Count:** 1-5
 * **Description:** [Resource management, tile-laying, economy building](https://boardgamegeek.com/boardgame/167791/terraforming-mars) 
 * **Interest:** 
+
+## Players and Teachers wanted!
+
+* [Cognitect's Game Shelf](https://docs.google.com/spreadsheets/d/1PTNUyt2SNlCFH3Ygk1zVpVjRFhGXTAtlpFnhLMkDbcM/edit#gid=0)
+* See a game on our list you want to learn? Let us know so we can find a teacher!
+* See a game on our list you want to teach? Sign up and we'll make sure the game is there for you.
