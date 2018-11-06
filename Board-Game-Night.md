@@ -1,9 +1,15 @@
-This wiki page is for suggestions for Clojure/conj 2018 Board Game Night. 
+This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-conj.org/) Board Game Night. 
 
 * When: Wednesday, November 28, 7:00-10:00 pm
-* Where: Durham Convention Center, Junior Ballroom B-C
+* Where: [Durham Convention Center](https://www.durhamconventioncenter.com/), Junior Ballroom B-C
 
-### Game
+## Players and Teachers wanted!
+
+* [Cognitect's Game Shelf](https://docs.google.com/spreadsheets/d/1PTNUyt2SNlCFH3Ygk1zVpVjRFhGXTAtlpFnhLMkDbcM/edit#gid=0)
+* See a game on our list you want to learn? Let us know so we can find a teacher!
+* See a game on our list you want to teach? Sign up and we'll make sure the game is there for you.
+
+### Game Template (Copy and Fill In)
 
 * **Hosted by:**
 * **Player Count:** 
@@ -46,8 +52,3 @@ This wiki page is for suggestions for Clojure/conj 2018 Board Game Night.
 * **Description:** [Resource management, tile-laying, economy building](https://boardgamegeek.com/boardgame/167791/terraforming-mars) 
 * **Interest:** 
 
-## Players and Teachers wanted!
-
-* [Cognitect's Game Shelf](https://docs.google.com/spreadsheets/d/1PTNUyt2SNlCFH3Ygk1zVpVjRFhGXTAtlpFnhLMkDbcM/edit#gid=0)
-* See a game on our list you want to learn? Let us know so we can find a teacher!
-* See a game on our list you want to teach? Sign up and we'll make sure the game is there for you.
