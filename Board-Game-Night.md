@@ -45,10 +45,10 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Description:** [Lightweight card/dice battler](https://boardgamegeek.com/boardgame/70323/king-tokyo) 
 * **Interest:** 
 
-### Terraforming Mars
+### A Study In Emerald
 
 * **Hosted by:** Marshall Thompson
 * **Player Count:** 1-5
-* **Description:** [Resource management, tile-laying, economy building](https://boardgamegeek.com/boardgame/167791/terraforming-mars) 
+* **Description:** [Sherlock Holmes meets Cthuhlu](https://boardgamegeek.com/boardgame/178054/study-emerald-second-edition) 
 * **Interest:** 
 
