@@ -26,3 +26,9 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Ambrose Bonnaire-Sergeant
 * **Description:** I present a bunch of future directions for Typed Clojure[Script] and we talk what you want to see and how you can help.
 * **Interest:** 
+
+### Experiments with Graal
+
+* **Hosted by:** Greg Look
+* **Description:** Discuss some recent experiments with compiling Clojure code to native binaries using Graal and the Substrate VM. We'll work up from extremely simple examples to a more complex monitoring daemon that requires more advanced usage of the SVM reflection and substitution tools.
+* **Interest:** 
