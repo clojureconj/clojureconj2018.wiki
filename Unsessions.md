@@ -20,3 +20,9 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Dustin Getz
 * **Description:** A new tool to develop web dashboards interactively with Datomic and Clojure http://www.hyperfiddle.net/
 * **Interest:** attendees list your interest here 
+
+### The next 3 years of Type checking for Clojure[Script]
+
+* **Hosted by:** Ambrose Bonnaire-Sergeant
+* **Description:** I present a bunch of future directions for Typed Clojure[Script] and we talk what you want to see and how you can help.
+* **Interest:** 
