@@ -19,7 +19,8 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 
 * **Hosted by:** Dustin Getz
 * **Description:** A new tool to develop web dashboards interactively with Datomic and Clojure http://www.hyperfiddle.net/
-* **Interest:** attendees list your interest here 
+* **Interest:** 
+  - Philipp Meier 
 
 ### The next 3 years of Type checking for Clojure[Script]
 
@@ -32,3 +33,4 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Greg Look
 * **Description:** Discuss some recent experiments with compiling Clojure code to native binaries using Graal and the Substrate VM. We'll work up from extremely simple examples to a more complex monitoring daemon that requires more advanced usage of the SVM reflection and substitution tools.
 * **Interest:** 
+  - Philipp Meier
