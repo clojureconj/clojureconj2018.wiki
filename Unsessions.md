@@ -15,3 +15,8 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 
 ## Proposals
 
+### Hyperfiddle
+
+* **Hosted by:** Dustin Getz
+* **Description:** A new tool to develop web dashboards interactively with Datomic and Clojure http://www.hyperfiddle.net/
+* **Interest:** attendees list your interest here 
