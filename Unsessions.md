@@ -34,3 +34,11 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Description:** Discuss some recent experiments with compiling Clojure code to native binaries using Graal and the Substrate VM. We'll work up from extremely simple examples to a more complex monitoring daemon that requires more advanced usage of the SVM reflection and substitution tools.
 * **Interest:** 
   - Philipp Meier, Bret Young
+
+### Formatting Clojure(script) source and data with zprint
+
+* **Hosted by:** Kim Kinnear
+* **Description:** I'll talk briefly about several ways that you can use [zprint](https://github.com/kkinnear/zprint) to format Clojure(script) source code -- including the  new, lightning fast graalvm binaries.  I'll also briefly demonstrate some useful (and little known) ways to use it to format your data structures at the REPL.  Then you can tell me how you would like your source to look and we'll see how to do that with zprint.  If zprint can't yet do it that way, we'll discuss what sort of configuration changes would 
+make sense to control any necessary enhancements.  I'm hoping for lots of questions and interactive discussion.
+* **Interest:** 
+
