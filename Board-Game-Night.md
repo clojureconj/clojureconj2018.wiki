@@ -8,6 +8,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * [Cognitect's Game Shelf](https://docs.google.com/spreadsheets/d/1PTNUyt2SNlCFH3Ygk1zVpVjRFhGXTAtlpFnhLMkDbcM/edit#gid=0)
 * See a game on our list you want to learn? Let us know so we can find a teacher!
 * See a game on our list you want to teach? Sign up and we'll make sure the game is there for you.
+* And feel free to bring a game!
 
 ### Game Template (Copy and Fill In)
 
