@@ -27,6 +27,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Ambrose Bonnaire-Sergeant
 * **Description:** I present a bunch of future directions for Typed Clojure[Script] and we talk what you want to see and how you can help.
 * **Interest:** 
+  - Amar Mehta
 
 ### Experiments with Graal
 
