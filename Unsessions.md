@@ -20,7 +20,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Dustin Getz
 * **Description:** A new tool to develop web dashboards interactively with Datomic and Clojure http://www.hyperfiddle.net/
 * **Interest:** 
-  - Philipp Meier 
+  - Philipp Meier, Shaun Lebron
 
 ### The next 3 years of Type checking for Clojure[Script]
 
@@ -52,3 +52,10 @@ make sense to control any necessary enhancements.  I'm hoping for lots of questi
 * **Interest:**
 
 
+### Realtalk is kinda like Lisp
+
+_NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
+
+* **Hosted by:** Shaun Lebron
+* **Description:** [Realtalk at Dynamicland](https://rsnous.com/posts/notes-from-dynamicland-geokit/#background-on-realtalk) is a "Mad Libs"-like language for physical programs to reason about the world around them.  I experimented with an interpreter for it written in JS, loosely based on what I learned from ClojureScript's read/analyze/eval phases. We can chat about different parts based on audience interest.
+* **Interest:** 
