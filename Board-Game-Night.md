@@ -1,7 +1,7 @@
 This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-conj.org/) Board Game Night. 
 
 * When: Wednesday, November 28, 7:00-10:00 pm
-* Where: [Durham Convention Center](https://www.durhamconventioncenter.com/), Junior Ballroom B-C
+* Where: [Durham Convention Center](https://www.durhamconventioncenter.com/), Grand Ballroom 1
 
 ## Players and Teachers wanted!
 
