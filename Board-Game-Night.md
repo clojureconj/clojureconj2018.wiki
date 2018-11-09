@@ -28,7 +28,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Hosted by:** Jaret Binford
 * **Player Count:** 4
 * **Description:** [Four player space strategy/conquest game](https://boardgamegeek.com/boardgame/197320/handful-stars) 
-* **Interest:** @dball
+* **Interest:** @dball, @kyptin
 
 
 ### Thornwatch
