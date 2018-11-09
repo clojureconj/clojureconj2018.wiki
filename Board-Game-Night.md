@@ -13,7 +13,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 
 * **Hosted by:**
 * **Player Count:** 
-* **Description:** 
+* **Description:** (boardgamegeek.com link please)
 * **Interest:** 
 
 ### Sentinels of the Multiverse
