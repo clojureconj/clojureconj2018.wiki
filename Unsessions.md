@@ -20,7 +20,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Dustin Getz
 * **Description:** A new tool to develop web dashboards interactively with Datomic and Clojure http://www.hyperfiddle.net/
 * **Interest:** 
-  - Philipp Meier, Shaun Lebron
+  - Philipp Meier, Shaun Lebron, Niko Göbel
 
 ### The next 3 years of Type checking for Clojure[Script]
 
@@ -34,7 +34,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Greg Look
 * **Description:** Discuss some recent experiments with compiling Clojure code to native binaries using Graal and the Substrate VM. We'll work up from extremely simple examples to a more complex monitoring daemon that requires more advanced usage of the SVM reflection and substitution tools.
 * **Interest:** 
-  - Philipp Meier, Bret Young, Kim Kinnear, Kasim Tuman
+  - Philipp Meier, Bret Young, Kim Kinnear, Kasim Tuman, Niko Göbel
 
 ### Formatting Clojure(script) source and data with zprint
 
@@ -59,3 +59,4 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 * **Hosted by:** Shaun Lebron
 * **Description:** [Realtalk at Dynamicland](https://rsnous.com/posts/notes-from-dynamicland-geokit/#background-on-realtalk) is a "Mad Libs"-like language for physical programs to reason about the world around them.  I experimented with an interpreter for it written in JS, loosely based on what I learned from ClojureScript's read/analyze/eval phases. We can chat about different parts based on audience interest.
 * **Interest:** 
+  - Niko Göbel
