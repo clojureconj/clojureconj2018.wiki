@@ -20,7 +20,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Dustin Getz
 * **Description:** A new tool to develop web dashboards interactively with Datomic and Clojure http://www.hyperfiddle.net/
 * **Interest:** 
-  - Philipp Meier, Shaun Lebron, Niko Göbel
+  - Philipp Meier, Shaun Lebron, Niko Göbel, David Sison
 
 ### The next 3 years of Type checking for Clojure[Script]
 
@@ -60,3 +60,8 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 * **Description:** [Realtalk at Dynamicland](https://rsnous.com/posts/notes-from-dynamicland-geokit/#background-on-realtalk) is a "Mad Libs"-like language for physical programs to reason about the world around them.  I experimented with an interpreter for it written in JS, loosely based on what I learned from ClojureScript's read/analyze/eval phases. We can chat about different parts based on audience interest.
 * **Interest:** 
   - Niko Göbel
+
+### Data Science/Machine Learning in Clojure (or not)
+* **Hosted by:** David Sison
+* **Description:** Would love to have an open discussion about where data science and machine learning fits in at your organization. Some questions to get the discussion going: What tools are being used? What role does Clojure play in your data science pipeline? What pain points are you experiencing when trying to include ML into your product? Full disclosure: I work for a company ([Metis Machine](https://metismachine.com/)) that has built a platform which is helping individuals and businesses deliver data science to production. However, this unsession will not be a sales pitch. Instead it'll be focused on improving the Clojure data science community as a whole through sharing our experiences and discussing ways to elevate Clojure as a first-class machine learning language and ecosystem.
+* **Interest:**
