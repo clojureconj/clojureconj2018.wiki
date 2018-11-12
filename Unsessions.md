@@ -61,6 +61,12 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 * **Interest:** 
   - Niko Göbel
 
+### Better syntax highlighting with tree-sitter
+
+* **Hosted by:** Chris Oakman
+* **Description:** [tree-sitter](https://tree-sitter.github.io/tree-sitter/) is an ambitious new library for language syntax highlighting being used by the Atom team and GitHub.com. Tree-sitter uses language grammars instead of regular expressions and supports fast updates as the user is typing (similar to persistent data structure operations). I have started work on a Clojure grammar for tree-sitter and am working on integrating it with Atom. In the unsession I can explain more about how tree-sitter works, show the current state of the Clojure grammar, and explain how it can be used to improve Clojure syntax highlighting in any environment. Better syntax highlighting for all!
+* **Interest:**
+
 ### Data Science/Machine Learning in Clojure (or not)
 * **Hosted by:** David Sison
 * **Description:** Would love to have an open discussion about where data science and machine learning fits in at your organization. Some questions to get the discussion going: What tools are being used? What role does Clojure play in your data science pipeline? What pain points are you experiencing when trying to include ML into your product? Full disclosure: I work for a company ([Metis Machine](https://metismachine.com/)) that has built a platform which is helping individuals and businesses deliver data science to production. However, this unsession will not be a sales pitch. Instead it'll be focused on improving the Clojure data science community as a whole through sharing our experiences and discussing ways to elevate Clojure as a first-class machine learning language and ecosystem.
