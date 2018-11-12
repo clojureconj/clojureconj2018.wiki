@@ -20,7 +20,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Dustin Getz
 * **Description:** A new tool to develop web dashboards interactively with Datomic and Clojure http://www.hyperfiddle.net/
 * **Interest:** 
-  - Philipp Meier, Shaun Lebron, Niko Göbel, David Sison
+  - Philipp Meier, Shaun Lebron, Niko Göbel, David Sison, Alan Thompson
 
 ### The next 3 years of Type checking for Clojure[Script]
 
@@ -34,7 +34,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Greg Look
 * **Description:** Discuss some recent experiments with compiling Clojure code to native binaries using Graal and the Substrate VM. We'll work up from extremely simple examples to a more complex monitoring daemon that requires more advanced usage of the SVM reflection and substitution tools.
 * **Interest:** 
-  - Philipp Meier, Bret Young, Kim Kinnear, Kasim Tuman, Niko Göbel, Dave Yarwood
+  - Philipp Meier, Bret Young, Kim Kinnear, Kasim Tuman, Niko Göbel, Dave Yarwood, Alan Thompson
 
 ### Formatting Clojure(script) source and data with zprint
 
@@ -42,7 +42,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Description:** I'll talk briefly about several ways that you can use [zprint](https://github.com/kkinnear/zprint) to format Clojure(script) source code -- including the  new, lightning fast graalvm binaries.  I'll also briefly demonstrate some useful (and little known) ways to use it to format your data structures at the REPL.  Then you can tell me how you would like your source to look and we'll see how to do that with zprint.  If zprint can't yet do it that way, we'll discuss what sort of configuration changes would 
 make sense to control any necessary enhancements.  I'm hoping for lots of questions and interactive discussion.
 * **Interest:** 
-  - Kasim Tuman, Dom Kiva-Meyer, Dave Yarwood
+  - Kasim Tuman, Dom Kiva-Meyer, Dave Yarwood, Alan Thompson
 
 
 ### Parsing any char(s) separated files with [csvx](https://github.com/oneness/csvx) 
@@ -70,4 +70,4 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 ### Data Science/Machine Learning in Clojure (or not)
 * **Hosted by:** David Sison
 * **Description:** Would love to have an open discussion about where data science and machine learning fits in at your organization. Some questions to get the discussion going: What tools are being used? What role does Clojure play in your data science pipeline? What pain points are you experiencing when trying to include ML into your product? Full disclosure: I work for a company ([Metis Machine](https://metismachine.com/)) that has built a platform which is helping individuals and businesses deliver data science to production. However, this unsession will not be a sales pitch. Instead it'll be focused on improving the Clojure data science community as a whole through sharing our experiences and discussing ways to elevate Clojure as a first-class machine learning language and ecosystem.
-* **Interest:**
+* **Interest:**   Alan Thompson
