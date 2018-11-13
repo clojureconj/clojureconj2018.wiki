@@ -73,3 +73,11 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 * **Hosted by:** David Sison
 * **Description:** Would love to have an open discussion about where data science and machine learning fits in at your organization. Some questions to get the discussion going: What tools are being used? What role does Clojure play in your data science pipeline? What pain points are you experiencing when trying to include ML into your product? Full disclosure: I work for a company ([Metis Machine](https://metismachine.com/)) that has built a platform which is helping individuals and businesses deliver data science to production. However, this unsession will not be a sales pitch. Instead it'll be focused on improving the Clojure data science community as a whole through sharing our experiences and discussing ways to elevate Clojure as a first-class machine learning language and ecosystem.
 * **Interest:**   Alan Thompson
+
+### Building Mobile Apps with Clojure/ClojureScript
+
+* **Hosted by:** Aaron Iba
+* **Description:** I can lead a discussion about mobile app development with Clojure/ClojureScript, and discuss my own recent experience.
+* **Interest:** 
+  - Aaron Iba
+
