@@ -34,7 +34,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Greg Look
 * **Description:** Discuss some recent experiments with compiling Clojure code to native binaries using Graal and the Substrate VM. We'll work up from extremely simple examples to a more complex monitoring daemon that requires more advanced usage of the SVM reflection and substitution tools.
 * **Interest:** 
-  - Philipp Meier, Bret Young, Kim Kinnear, Kasim Tuman, Niko Göbel, Dave Yarwood, Alan Thompson
+  - Philipp Meier, Bret Young, Kim Kinnear, Kasim Tuman, Niko Göbel, Dave Yarwood, Alan Thompson, Alex Miller
 
 ### Formatting Clojure(script) source and data with zprint
 
@@ -49,7 +49,8 @@ make sense to control any necessary enhancements.  I'm hoping for lots of questi
 
 * **Hosted by:** Kasim Tuman
 * **Description:** I will present a small dependency free lib called `csvx` that has been super useful for me using just repl to parse large text files with all size and shapes. Also talk about how it could be used to help mitigate your project's external lib dependencies under certain use cases.
-* **Interest:**
+* **Interest:** 
+  - Alex Miller
 
 
 ### Realtalk is kinda like Lisp
