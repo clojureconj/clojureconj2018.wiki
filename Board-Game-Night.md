@@ -58,4 +58,4 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Hosted by:** Tiago Luchini
 * **Player Count:** 8
 * **Description:** [4 vs 4 real-time Battleship, ish](https://boardgamegeek.com/boardgame/171131/captain-sonar)
-* **Interest:** Stephen Cagle
+* **Interest:** Stephen Cagle, Steve Ashton
