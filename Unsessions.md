@@ -34,7 +34,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Greg Look
 * **Description:** Discuss some recent experiments with compiling Clojure code to native binaries using Graal and the Substrate VM. We'll work up from extremely simple examples to a more complex monitoring daemon that requires more advanced usage of the SVM reflection and substitution tools.
 * **Interest:** 
-  - Philipp Meier, Bret Young, Kim Kinnear, Kasim Tuman, Niko Göbel, Dave Yarwood, Alan Thompson, Alex Miller
+  - Philipp Meier, Bret Young, Kim Kinnear, Kasim Tuman, Niko Göbel, Dave Yarwood, Alan Thompson, Alex Miller, Bryan Maass
 
 ### Formatting Clojure(script) source and data with zprint
 
@@ -42,7 +42,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Description:** I'll talk briefly about several ways that you can use [zprint](https://github.com/kkinnear/zprint) to format Clojure(script) source code -- including the  new, lightning fast graalvm binaries.  I'll also briefly demonstrate some useful (and little known) ways to use it to format your data structures at the REPL.  Then you can tell me how you would like your source to look and we'll see how to do that with zprint.  If zprint can't yet do it that way, we'll discuss what sort of configuration changes would 
 make sense to control any necessary enhancements.  I'm hoping for lots of questions and interactive discussion.
 * **Interest:** 
-  - Kasim Tuman, Dom Kiva-Meyer, Dave Yarwood, Alan Thompson
+  - Kasim Tuman, Dom Kiva-Meyer, Dave Yarwood, Alan Thompson, Bryan Maass
 
 
 ### Parsing any char(s) separated files with [csvx](https://github.com/oneness/csvx) 
@@ -66,7 +66,7 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 
 * **Hosted by:** Chris Oakman
 * **Description:** [tree-sitter](https://tree-sitter.github.io/tree-sitter/) is an ambitious new library for language syntax highlighting being used by the Atom team and GitHub.com. Tree-sitter uses language grammars instead of regular expressions and supports fast updates as the user is typing (similar to persistent data structure operations). I have started work on a Clojure grammar for tree-sitter and am working on integrating it with Atom. In the unsession I can explain more about how tree-sitter works, show the current state of the Clojure grammar, and explain how it can be used to improve Clojure syntax highlighting in any environment. Better syntax highlighting for all!
-* **Interest:**  Kasim Tuman
+* **Interest:**  Kasim Tuman, Bryan Maass
 
 
 ### Data Science/Machine Learning in Clojure (or not)
@@ -79,5 +79,4 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 * **Hosted by:** Aaron Iba
 * **Description:** I can lead a discussion about mobile app development with Clojure/ClojureScript, and discuss my own recent experience.
 * **Interest:** 
-  - Aaron Iba
-
+  - Aaron Iba, Bryan Maass
