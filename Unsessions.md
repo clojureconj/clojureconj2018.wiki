@@ -85,4 +85,4 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 
 * **Hosted by:** Tom Brooke
 * **Description** The legal world presents a huge opportunity since it is an area that has traditionally been lagging in technology but it has recently been discovering tech. There are established products for contract review and e-discovery but currently the Legal Tech world is filled with hype about AI, Blockchain, Smart Contracts and Robot Lawyers. Clojure is a sharp tool for difficult problems and law presents a lot of difficult problems. I am a practicing lawyer, adjunct law professor and novice Clojurist. I can lead a discussion about uses and opportunities for Clojure/Clojurescript in the legal arena.
-* **Interest:**
+* **Interest:** Yana Lebedeva
