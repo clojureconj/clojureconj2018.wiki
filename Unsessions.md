@@ -80,3 +80,9 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 * **Description:** I can lead a discussion about mobile app development with Clojure/ClojureScript, and discuss my own recent experience.
 * **Interest:** 
   - Aaron Iba, Bryan Maass
+
+### Legal Clojure
+
+* **Hosted by:** Tom Brooke
+* **Description** The legal world presents a huge opportunity since it is an area that has traditionally been lagging in technology but it has recently been discovering tech. There are established products for contract review and e-discovery but currently the Legal Tech world is filled with hype about AI, Blockchain, and smart contracts and robot lawyers. Clojure is a sharp tool for difficult problems and Law presents a lot of difficult problems. I am a practicing lawyer, adjunct law professor and novice Clojurist and I can lead a discussion about uses and opportunities for Clojure/Clojurescript in the legal arena.
+* **Interest**
