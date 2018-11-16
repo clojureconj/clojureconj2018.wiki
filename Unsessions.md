@@ -7,7 +7,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 
 ## Proposal template
 
-### Elements of Abstraction
+### Proposed topic
 
 * **Hosted by:** host
 * **Description:** short description
