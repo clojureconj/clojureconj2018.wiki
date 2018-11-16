@@ -5,3 +5,7 @@
 [Cocoa Cinnamon](http://www.cocoacinnamon.com/) [420 W Geer St, Durham, NC 27701]
 
 # Events
+
+## Friday, November 30
+
+* [@dave_yarwood](https://twitter.com/dave_yarwood)'s band [Exit Mice](https://exitmice.bandcamp.com) will be playing at [the Pinhook](https://www.thepinhook.com/) [117 W Main St], opening for the band Soccer Mommy. $12, door 8pm, show 9pm. More event details [here](https://www.thepinhook.com/event/1730994-soccer-mommy-durham/). 
