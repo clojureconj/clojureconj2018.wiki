@@ -87,3 +87,11 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 * **Description** The legal world presents a huge opportunity since it is an area that has traditionally been lagging in technology but it has recently been discovering tech. There are established products for contract review and e-discovery but currently the Legal Tech world is filled with hype about AI, Blockchain, Smart Contracts and Robot Lawyers. Clojure is a sharp tool for difficult problems and law presents a lot of difficult problems. I am a practicing lawyer, adjunct law professor and novice Clojurist. I can lead a discussion about uses and opportunities for Clojure/Clojurescript in the legal arena.
 * **Interest:**
   - Yana Lebedeva
+
+### CIDER's Orchard: A Fertile Ground for Clojure Development Tools
+
+* **Hosted by:** Bozhidar Batsov
+* **Description:** Many people think of CIDER as a single (Emacs) project, but that’s not really the case. In fact the reality is quite different from that common perception. The vast majority of CIDER’s functionality lives in many Clojure libraries, that are general-purpose and have no specific ties to Emacs and CIDER. I call all those libraries and tools “CIDER’s Orchard”2 - the fertile ground on which Clojure tooling grows and thrives. My use of the word Clojure here is deliberate, as these days a lot of Clojure development tools share that same foundation.
+
+More details on the subject can be found [here](https://metaredux.com/posts/2018/11/09/ciders-orchard-the-heart.html).
+* **Interest:** 
