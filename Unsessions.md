@@ -95,3 +95,4 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 
 More details on the subject can be found [here](https://metaredux.com/posts/2018/11/09/ciders-orchard-the-heart.html).
 * **Interest:** 
+- Tiago Luchini
