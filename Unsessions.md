@@ -20,7 +20,7 @@ This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions
 * **Hosted by:** Dustin Getz
 * **Description:** A new tool to develop web dashboards interactively with Datomic and Clojure http://www.hyperfiddle.net/
 * **Interest:** 
-  - Philipp Meier, Shaun Lebron, Niko Göbel, David Sison, Alan Thompson, Tom Brooke
+  - Philipp Meier, Shaun Lebron, Niko Göbel, David Sison, Alan Thompson, Tom Brooke, Ben Mabey
 
 ### The next 3 years of Type checking for Clojure[Script]
 
