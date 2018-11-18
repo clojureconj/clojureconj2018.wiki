@@ -97,3 +97,4 @@ More details on the subject can be found [here](https://metaredux.com/posts/2018
 * **Interest:** 
   - Tiago Luchini
   - David Whittington
+  - Juan Maya
