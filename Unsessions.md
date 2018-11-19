@@ -66,7 +66,7 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 
 * **Hosted by:** Chris Oakman
 * **Description:** [tree-sitter](https://tree-sitter.github.io/tree-sitter/) is an ambitious new library for language syntax highlighting being used by the Atom team and GitHub.com. Tree-sitter uses language grammars instead of regular expressions and supports fast updates as the user is typing (similar to persistent data structure operations). I have started work on a Clojure grammar for tree-sitter and am working on integrating it with Atom. In the unsession I can explain more about how tree-sitter works, show the current state of the Clojure grammar, and explain how it can be used to improve Clojure syntax highlighting in any environment. Better syntax highlighting for all!
-* **Interest:**  Kasim Tuman, Bryan Maass
+* **Interest:**  Kasim Tuman, Bryan Maass, Jason Felice
 
 
 ### Data Science/Machine Learning in Clojure (or not)
@@ -98,3 +98,4 @@ More details on the subject can be found [here](https://metaredux.com/posts/2018
   - Tiago Luchini
   - David Whittington
   - Juan Maya
+  - Jason Felice
