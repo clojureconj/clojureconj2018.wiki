@@ -83,7 +83,7 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 * **Hosted by:** Aaron Iba
 * **Description:** I can lead a discussion about mobile app development with Clojure/ClojureScript, and discuss my own recent experience.
 * **Interest:** 
-  - Aaron Iba, Bryan Maass, Jeff Terrell (@kyptin)
+  - Aaron Iba, Bryan Maass, Jeff Terrell
 
 ### Legal Clojure
 
