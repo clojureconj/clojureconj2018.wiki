@@ -29,7 +29,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Hosted by:** Jaret Binford
 * **Player Count:** 4
 * **Description:** [Four player space strategy/conquest game](https://boardgamegeek.com/boardgame/197320/handful-stars) 
-* **Interest:** @dball, Jeff Terrell, David Sison
+* **Interest:** @dball, Jeff Terrell
 
 
 ### Thornwatch
@@ -51,7 +51,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Hosted by:** Marshall Thompson
 * **Player Count:** 2-5
 * **Description:** [Sherlock Holmes meets Cthuhlu](https://boardgamegeek.com/boardgame/178054/study-emerald-second-edition) 
-* **Interest:** @rodsenra, David Sison
+* **Interest:** @rodsenra
 
 ### Captain Sonar
 
@@ -59,3 +59,10 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Player Count:** 8
 * **Description:** [4 vs 4 real-time Battleship, ish](https://boardgamegeek.com/boardgame/171131/captain-sonar)
 * **Interest:** Stephen Cagle, Steve Ashton
+
+### Codenames
+
+* **Hosted by:** Ben Grabow
+* **Player Count:** 4-8
+* **Description:** [Spy-themed word association party game](https://boardgamegeek.com/boardgame/178900/codenames)
+* **Interest:** 
