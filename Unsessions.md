@@ -31,7 +31,7 @@ We had several talks with low interest. Rather than schedule those to specific t
 * **Hosted by:** Ambrose Bonnaire-Sergeant
 * **Description:** I present a bunch of future directions for Typed Clojure[Script] and we talk what you want to see and how you can help.
 * **Interest:** 
-  - Amar Mehta, Dave Yarwood, Scott Brown
+  - Amar Mehta, Dave Yarwood, Scott Brown, Jason Walsh
 
 ### Experiments with Graal
 
@@ -76,7 +76,7 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 ### Data Science/Machine Learning in Clojure (or not)
 * **Hosted by:** David Sison
 * **Description:** Would love to have an open discussion about where data science and machine learning fits in at your organization. Some questions to get the discussion going: What tools are being used? What role does Clojure play in your data science pipeline? What pain points are you experiencing when trying to include ML into your product? Full disclosure: I work for a company ([Metis Machine](https://metismachine.com/)) that has built a platform which is helping individuals and businesses deliver data science to production. However, this unsession will not be a sales pitch. Instead it'll be focused on improving the Clojure data science community as a whole through sharing our experiences and discussing ways to elevate Clojure as a first-class machine learning language and ecosystem.
-* **Interest:**   Alan Thompson, Ben Kamphaus
+* **Interest:**   Alan Thompson, Ben Kamphaus, Jason Walsh
 
 ### Building Mobile Apps with Clojure/ClojureScript
 
@@ -103,3 +103,4 @@ More details on the subject can be found [here](https://metaredux.com/posts/2018
   - David Whittington
   - Juan Maya
   - Jason Felice
+  - Jason Walsh
