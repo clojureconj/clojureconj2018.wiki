@@ -1,17 +1,20 @@
-This wiki page is for suggestions for Clojure/conj 2018 "Unsessions". Unsessions give you the opportunity to propose your own topics and find others with similar interests. We'll have several rooms available at the conference hotel on the night of Thursday, Nov 29.
+**The schedule has now been set - please contact events@cognitect.com for any changes.**
+
+This wiki page is for Clojure/conj 2018 "Unsessions". Unsessions give you the opportunity to propose your own discussion topics and find others with similar interests. We'll have several rooms available at the conference hotel on the night of Thursday, Nov 29.
 
 * When: Thursday, Nov 29, 7:00-10:00 pm (1-hour slots)
 * Where: Durham Convention Center
 * Equipment: Projectors and screens will be available
 * Add proposal or interest by: Sunday, Nov 18th
 
-## Proposal template
+| Time | Junior Ballroom B-C | Junior Ballroom A | Green Room (no AV) |
+|--:|:--:|:--:|:--:|
+|7:00 pm| [Type checking for Clojure[Script]](#the-next-3-years-of-type-checking-for-clojurescript) | [Tree-sitter](#better-syntax-highlighting-with-tree-sitter) | _Sign up on door for discussion slot_ |
+|8:00 pm| [Hyperfiddle](#hyperfiddle) | [CIDER's Orchard](#ciders-orchard-a-fertile-ground-for-clojure-development-tools) | _Sign up on door for discussion slot_ |
+|9:00 pm| [Experiments with Graal](#experiments-with-graal) | [zprint](#formatting-clojurescript-source-and-data-with-zprint) | [Data Science / Machine Learning](#data-sciencemachine-learning-in-clojure-or-not) |
+---
 
-### Proposed topic
-
-* **Hosted by:** host
-* **Description:** short description
-* **Interest:** attendees list your interest here 
+We had several talks with low interest. Rather than schedule those to specific times, we'll have a sign-up sheet by the Green Room on Thursday night where you can sign up for half-hour discussion times.
 
 ## Proposals
 
