@@ -31,7 +31,7 @@ We had several talks with low interest. Rather than schedule those to specific t
 * **Hosted by:** Ambrose Bonnaire-Sergeant
 * **Description:** I present a bunch of future directions for Typed Clojure[Script] and we talk what you want to see and how you can help.
 * **Interest:** 
-  - Amar Mehta, Dave Yarwood, Scott Brown, Jason Walsh
+  - Amar Mehta, Dave Yarwood, Scott Brown, Jason Walsh, Sean Corfield 
 
 ### Experiments with Graal
 
