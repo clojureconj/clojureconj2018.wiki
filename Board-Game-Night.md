@@ -68,7 +68,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Interest:** 
 
 ### Magic Maze
-* **Hosted by:** Chris Redinger
+* **Hosted by:** [Chris Redinger](https://twitter.com/redinger)
 * **Player Count:** 2-8 (but, people can come and go as they please, each game takes 5-10 minutes)
 * **Description:** [Real-time, cooperative game](https://boardgamegeek.com/boardgame/209778/magic-maze)
 * **Interest:** 
