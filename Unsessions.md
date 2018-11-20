@@ -38,7 +38,7 @@ We had several talks with low interest. Rather than schedule those to specific t
 * **Hosted by:** Greg Look
 * **Description:** Discuss some recent experiments with compiling Clojure code to native binaries using Graal and the Substrate VM. We'll work up from extremely simple examples to a more complex monitoring daemon that requires more advanced usage of the SVM reflection and substitution tools.
 * **Interest:** 
-  - Philipp Meier, Bret Young, Kim Kinnear, Kasim Tuman, Niko Göbel, Dave Yarwood, Alan Thompson, Alex Miller, Bryan Maass, Tom Brooke
+  - Philipp Meier, Bret Young, Kim Kinnear, Kasim Tuman, Niko Göbel, Dave Yarwood, Alan Thompson, Alex Miller, Bryan Maass, Tom Brooke, Juan Maya
 
 ### Formatting Clojure(script) source and data with zprint
 
