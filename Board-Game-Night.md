@@ -66,3 +66,9 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Player Count:** 4-8
 * **Description:** [Spy-themed word association party game](https://boardgamegeek.com/boardgame/178900/codenames)
 * **Interest:** 
+
+### Magic Mage
+* **Hosted by:** Chris Redinger
+* **Player Count:** 2-8
+* **Description:** [Real-time, cooperative game](https://boardgamegeek.com/boardgame/209778/magic-maze)
+* **Interest:** 
