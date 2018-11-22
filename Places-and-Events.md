@@ -1,5 +1,7 @@
 # Places
 
+See also [Clojure/conj 2018 Durham Guide wiki page](https://github.com/clojureconj2018/Durham-Guide/wiki/Durham-Guide)
+
 ## Coffee Shops
 
 [Cocoa Cinnamon](http://www.cocoacinnamon.com/) [420 W Geer St, Durham, NC 27701]
