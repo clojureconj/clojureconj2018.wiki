@@ -55,6 +55,7 @@ make sense to control any necessary enhancements.  I'm hoping for lots of questi
 * **Description:** I will present a small dependency free lib called `csvx` that has been super useful for me using just repl to parse large text files with all size and shapes. Also talk about how it could be used to help mitigate your project's external lib dependencies under certain use cases.
 * **Interest:** 
   - Alex Miller
+  - Juan Maya
 
 
 ### Realtalk is kinda like Lisp
