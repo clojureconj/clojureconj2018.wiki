@@ -58,7 +58,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Hosted by:** Marshall Thompson
 * **Player Count:** 2-5
 * **Description:** [Sherlock Holmes meets Cthuhlu](https://boardgamegeek.com/boardgame/178054/study-emerald-second-edition) 
-* **Interest:** @rodsenra, Shaun Mahood
+* **Interest:** @rodsenra, Shaun Mahood, Frederik Esser
 
 ### Captain Sonar
 
