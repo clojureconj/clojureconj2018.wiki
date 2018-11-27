@@ -12,9 +12,16 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 
 ### Game Template (Copy and Fill In)
 
-* **Hosted by:**
+* **Hosted by:** 
 * **Player Count:** 
 * **Description:** (boardgamegeek.com link please)
+* **Interest:** 
+
+### Core Worlds
+
+* **Hosted by:** Rich Hickey
+* **Player Count:** 4
+* **Description:** [Tactical galactic deck/tableau builder](https://boardgamegeek.com/boardgame/98351/core-worlds)
 * **Interest:** 
 
 ### Sentinels of the Multiverse
