@@ -17,6 +17,13 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Description:** (boardgamegeek.com link please)
 * **Interest:** 
 
+### Hanabi
+
+* **Hosted by:** Robert Mather
+* **Player Count:** 2-5
+* **Description:** [Collaborative card game](https://boardgamegeek.com/boardgame/98778/hanabi) 
+* **Interest:** 
+
 ### Core Worlds
 
 * **Hosted by:** Rich Hickey
