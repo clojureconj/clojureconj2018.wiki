@@ -44,7 +44,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Hosted by:** Justin Gehtland
 * **Player Count:** 3-6
 * **Description:** [3-6 player collaborative RPG/cards/board/etc.](https://boardgamegeek.com/boardgame/159011/thornwatch) 
-* **Interest:** @dustingetz, Matthew Darling, @ClashTheBunny
+* **Interest:** @dustingetz, Matthew Darling, @ClashTheBunny, Frederik Esser
 
 ### King of Tokyo
 
