@@ -51,7 +51,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Hosted by:** Luke VanderHart
 * **Player Count:** 2-6
 * **Description:** [Lightweight card/dice battler](https://boardgamegeek.com/boardgame/70323/king-tokyo) 
-* **Interest:** @gigasquid, @aiba, Brendan Cannell
+* **Interest:** @gigasquid, @aiba, Brendan Cannell, @ordnungswidrig
 
 ### A Study In Emerald
 
