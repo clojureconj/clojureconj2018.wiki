@@ -90,6 +90,6 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 ### Dungeons & Dragons: Waterdeep Dragon Heist
 
 * **Hosted by:** Daniel Johnson
-* **Player Count:** 3 - 9
-* **Description:** [Jump in with a pre-fab character to play a session of the latest D&D adventure](http://dnd.wizards.com/products/tabletop-games/rpg-products/waterdeep-dragon-heist)
+* **Player Count:** 3 - 9 (providing prefabricated character sheets for players to choose from so we can skip character creation and jump right in to playing)
+* **Description:** [Come play a session of the latest D&D adventure](http://dnd.wizards.com/products/tabletop-games/rpg-products/waterdeep-dragon-heist)
 * **Interest:** 
