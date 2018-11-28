@@ -86,3 +86,10 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Player Count:** 2-8 (but, people can come and go as they please, each game takes 5-10 minutes)
 * **Description:** [Real-time, cooperative game](https://boardgamegeek.com/boardgame/209778/magic-maze)
 * **Interest:** 
+
+### Dungeons & Dragons: Waterdeep Dragon Heist
+
+* **Hosted by:** Daniel Johnson
+* **Player Count:** 3 - 9
+* **Description:** [Jump in with a pre-fab character to play a session of the latest D&D adventure](http://dnd.wizards.com/products/tabletop-games/rpg-products/waterdeep-dragon-heist)
+* **Interest:** 
