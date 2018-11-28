@@ -3,6 +3,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * When: Wednesday, November 28, 7:00-10:00 pm
 * Where: [Durham Convention Center](https://www.durhamconventioncenter.com/), Grand Ballroom 1
 
+![Game night games](https://drive.google.com/file/d/1RLumhwduAuqBP-7ydqrTYAUk7SorpZBF/view?usp=sharing)
 ## Players and Teachers wanted!
 
 * [Cognitect's Game Shelf](https://docs.google.com/spreadsheets/d/1PTNUyt2SNlCFH3Ygk1zVpVjRFhGXTAtlpFnhLMkDbcM/edit#gid=0)
