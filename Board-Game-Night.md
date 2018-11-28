@@ -79,7 +79,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Hosted by:** Ben Grabow
 * **Player Count:** 4-8
 * **Description:** [Spy-themed word association party game](https://boardgamegeek.com/boardgame/178900/codenames)
-* **Interest:** @christianromney
+* **Interest:** @christianromney, Brent Walter
 
 ### Magic Maze
 * **Hosted by:** [Chris Redinger](https://twitter.com/redinger)
