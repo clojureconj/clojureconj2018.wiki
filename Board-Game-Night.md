@@ -36,7 +36,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Hosted by:** Stuart Halloway
 * **Player Count:** 4
 * **Description:** [Collaborative superhero card game](https://boardgamegeek.com/boardgame/102652/sentinels-multiverse) 
-* **Interest:** @DomKM, @LilyMGoh, @fogus, @christianromney
+* **Interest:** @DomKM, @LilyMGoh, @fogus, @christianromney, @ClashTheBunny (If there is opportunity for a second game)
 
 ### Handful of Stars
 
