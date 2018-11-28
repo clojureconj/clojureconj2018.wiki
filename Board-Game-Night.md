@@ -29,7 +29,7 @@ This wiki page is for suggestions for [Clojure/conj 2018](http://2018.clojure-co
 * **Hosted by:** Rich Hickey
 * **Player Count:** 4
 * **Description:** [Tactical galactic deck/tableau builder](https://boardgamegeek.com/boardgame/98351/core-worlds)
-* **Interest:** Brooke Swanson, @tclamb, @lvh
+* **Interest:** Brooke Swanson, @tclamb, @lvh, Brendan Cannell
 
 ### Sentinels of the Multiverse
 
