@@ -66,6 +66,7 @@ _NOTE TO SCHEDULER: The host would like to attend the Hyperfiddle unsession_
 * **Description:** [Realtalk at Dynamicland](https://rsnous.com/posts/notes-from-dynamicland-geokit/#background-on-realtalk) is a "Mad Libs"-like language for physical programs to reason about the world around them.  I experimented with an interpreter for it written in JS, loosely based on what I learned from ClojureScript's read/analyze/eval phases. We can chat about different parts based on audience interest.
 * **Interest:** 
   - Niko Göbel
+  - Conor White-Sullivan
 
 ### Better syntax highlighting with tree-sitter
 
