@@ -105,3 +105,4 @@ More details on the subject can be found [here](https://metaredux.com/posts/2018
   - Juan Maya
   - Jason Felice
   - Jason Walsh
+  - Elena Machkasova
