@@ -20,4 +20,4 @@ RoamResear.ch (a startup building a collaborative org-mode) will be hosting a pa
 
 Location: 519 East Greer Street, Durham (25 min walk from convention center)
 
-Start time: 1pm
+Start time: 1:30pm
