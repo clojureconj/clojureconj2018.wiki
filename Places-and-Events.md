@@ -18,6 +18,6 @@ See also [Clojure/conj 2018 Durham Guide wiki page](https://github.com/clojureco
 
 RoamResear.ch (a startup building a collaborative org-mode) will be hosting a party after the conference where there will be lots of Maybe-beer, Maybe-coffee and Maybe-food. 
 
-Location: 519 East Greer Street, Durham (25 min walk from convention center)
+Location: 519 East Geer Street, Durham (25 min walk from convention center)
 
 Start time: 1:30pm
